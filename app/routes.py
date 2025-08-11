@@ -13,6 +13,4 @@ def get_forecast():
         results = get_weather(latitude, longitude, date)
     except error.HTTPError as err:
         return err.code
-    #if date < datetime.today():
-    #    raise ValueError('Cannot retrieve a forecast for a day that has already occurred')
     return jsonify(results)
